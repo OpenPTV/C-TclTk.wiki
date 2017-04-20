@@ -1,5 +1,3 @@
-*
-
 ## Installation on Mac OS X (2017)
 
 * The Mac OS X version 10.12.4 macOS Sierra
@@ -13,13 +11,13 @@
 If already installed, use `brew upgrade libtiff`
 * Download the ZIP https://github.com/OpenPTV/C-TclTk/archive/master.zip (or `git clone https://github.com/OpenPTV/C-TclTk.git`
 * Run Cmake in the directory (after uncompressing the ZIP file, of course):
-    cmake .
-    make
+    `cmake .`
+    `make`
 
 * Run 3D-PTV from the working folder `test` (!):
 
-    cd test
-    ../bin/3dptv ../ptv.tcl
+`    cd test`
+    `../bin/3dptv ../ptv.tcl`
 
  
 
