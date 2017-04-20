@@ -18,6 +18,7 @@ If already installed, use `brew upgrade libtiff`
 * Run 3D-PTV from the working folder `test` (!):
 
       cd test
+      mkdir res
       ../bin/3dptv ../ptv.tcl
 
  
